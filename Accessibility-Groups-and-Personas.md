@@ -1,4 +1,4 @@
-Author: clfernandez
+Author: clfernandes
 
 A persona is a fictional character created to represent a specific user type that might use a product, service, or website. Personas are based on real user research and data, and they include details about the user's goals, needs, behaviors, motivations, and pain points. Personas help us discuss trade-offs and compromises between different accessibility behaviors. For example, some behavior might be really good for one user, and really bad for another, or ok for both.
 
