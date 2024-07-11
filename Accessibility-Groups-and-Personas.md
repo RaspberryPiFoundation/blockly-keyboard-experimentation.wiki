@@ -23,7 +23,7 @@ The following are examples of personas within our priority user groups. These ex
 
 ### Alex (Blind, 10 years old)
 
-Alex is a 5th-grade student who is completely blind. He is new to coding and uses JAWS screen reader with keyboard navigation to interact with his computer. 
+Alex is a 5th-grade student who is completely blind. He is new to coding and uses JAWS screen reader with keyboard navigation to interact with his computer. He is still learning how to use JAWS, with support from a TVI (teacher of the visually impaired).
 
 ### Maria (Low Vision, 15 years old)
 
