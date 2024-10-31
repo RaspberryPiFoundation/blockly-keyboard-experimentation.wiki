@@ -3,7 +3,7 @@ On 28–29th November, members of the [Micro:bit Educational Foundation](https:/
 
 ## Christopher's notes
 
-[Christopher][https://github.com/cpcallen] observed the testing and  made the following notes, divided roughly into bugs (in the keyboard nav plugin and/or Blockly), feature requests, and topics for discussion.
+[Christopher](https://github.com/cpcallen) observed the testing and  made the following notes, divided roughly into bugs (in the keyboard nav plugin and/or Blockly), feature requests, and topics for discussion.
 
 ### Bugs
 
