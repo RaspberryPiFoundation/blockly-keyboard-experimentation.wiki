@@ -5,6 +5,8 @@ On 28–29th November, members of the [Micro:bit Educational Foundation](https:/
 
 [Christopher](https://github.com/cpcallen) observed the testing and  made the following notes, divided roughly into bugs (in the keyboard nav plugin and/or Blockly), feature requests, and topics for discussion.
 
+Actionable items from these notes [have been transcribed into issue #86](https://github.com/google/blockly-keyboard-experimentation/issues/86); please see there for up-to-date information about any activity resulting from the observations noted here.
+
 ### Bugs
 
 Problems that were noted that seem to be straightforwardly bugs:
