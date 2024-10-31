@@ -45,13 +45,13 @@ Ideas for making keyboard navigation easier and more intuitive:
   * Open a (small) gap while chosing a statement block from the toolbox.
   * Move existing value block aside (possibly with linking line) while choosing a value block from the toolbox.
  
-### Must not be fixed:
+### Must not be fixed
 
 * Clicking block on flyout (in categories toolbox) drops it onto the workspace
   * Emergent behaviour, not intentional.
   * Depended upon by many instructions on how to use Blockly apps.
 
-### Other / for discussion:
+### Other / for discussion
 
 * **Marker is not intuitive**
 * Use copy and paste for placing blocks?
@@ -65,7 +65,9 @@ Ideas for making keyboard navigation easier and more intuitive:
 * Should Blockly workspace be greyed out when it does not have focus?
   * Probably not, as would be weird if using mouse.
 
-### Ideas for future testing:
+### Ideas for future testing
 
-* To get them more confident with using keyboard nav, start early in session with nav active and ask them to delete some certain bit code.
+* To get them more confident with using keyboard nav, start early in session with nav active and ask them to delete some certain bit code. 
 * Follow this with opening a new tab and then getting them to navigate to the code editor.
+
+(These were tried with some later participants.)
