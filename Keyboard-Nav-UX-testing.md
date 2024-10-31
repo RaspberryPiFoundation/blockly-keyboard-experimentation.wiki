@@ -1,5 +1,5 @@
 # Keyboard Nav UX Testing
-On 28–29th November, members of the [Micro:bit Educational Foundation](https://microbit.org/) conducted two days of user experience testing with children ages 8–14.
+On 28–29th October 2024, members of the [Micro:bit Educational Foundation](https://microbit.org/) conducted two days of user experience testing with children ages 8–14.
 
 ## Christopher's notes
 
