@@ -21,7 +21,7 @@ March:
 After March 14 we hope to have a readout from the micro:bit user testing, and will do detailed planning accordingly. We will also integrate feedback from tests run by any other partners up to that point.
 
 April:
-- Formal or informal testing by visually impaired users in the US
+- Formal or informal testing by visually impaired (likely partially sighted but not screenreader-dependent) users in the US
 - Bug bashing as needed based on partner integrations- Continuing implementation work in both core and the plugin
 - Finalize core Blockly APIs added/changed by this work
 - [Target feature-complete for launch by May 9](https://github.com/google/blockly-keyboard-experimentation/milestone/3)
